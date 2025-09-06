@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Process Timeline - EVA School</title>
+    <link rel="stylesheet" href="time.css">
+    <link rel="stylesheet" href="../index-style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="timeline-container">
+        <div class="timeline-header">
+            <h2>Application Process</h2>
+            <p>Follow these simple steps to join EVA International School</p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item" data-step="1">
+                <div class="timeline-marker">
+                    <div class="timeline-icon">
+                        <i class="fas fa-user-plus"></i>
+                    </div>
+                    <div class="step-number">1</div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Step 1</div>
+                    <h3>Initial Registration</h3>
+                    <p>Begin your journey by clicking "Apply Now" on our homepage. Create your account and start the application process with basic information.</p>
+                    <div class="timeline-duration">
+                        <i class="fas fa-clock"></i>
+                        <span>5-10 minutes</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-step="2">
+                <div class="timeline-marker">
+                    <div class="timeline-icon">
+                        <i class="fas fa-file-alt"></i>
+                    </div>
+                    <div class="step-number">2</div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Step 2</div>
+                    <h3>Complete Application Form</h3>
+                    <p>Fill out the comprehensive application form with your academic history, personal information, and program preferences. Upload required documents.</p>
+                    <div class="timeline-duration">
+                        <i class="fas fa-clock"></i>
+                        <span>20-30 minutes</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-step="3">
+                <div class="timeline-marker">
+                    <div class="timeline-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <div class="step-number">3</div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Step 3</div>
+                    <h3>Program Selection</h3>
+                    <p>Choose your preferred specialization: Pharmaceutical Maintenance or Software Development. Rank your top 3 choices for priority consideration.</p>
+                    <div class="timeline-duration">
+                        <i class="fas fa-clock"></i>
+                        <span>10-15 minutes</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-step="4">
+                <div class="timeline-marker">
+                    <div class="timeline-icon">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <div class="step-number">4</div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Step 4</div>
+                    <h3>Assessment & Interview</h3>
+                    <p>Attend entrance examinations in English, Mathematics, and Arabic. Participate in a personal interview and career aptitude assessment.</p>
+                    <div class="timeline-duration">
+                        <i class="fas fa-clock"></i>
+                        <span>2-3 hours</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-step="5">
+                <div class="timeline-marker">
+                    <div class="timeline-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div class="step-number">5</div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Step 5</div>
+                    <h3>Medical Examination</h3>
+                    <p>Complete required medical examinations and drug screening tests. Submit all medical documentation and health certificates.</p>
+                    <div class="timeline-duration">
+                        <i class="fas fa-clock"></i>
+                        <span>1-2 hours</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-step="6">
+                <div class="timeline-marker">
+                    <div class="timeline-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <div class="step-number">6</div>
+                </div>
+                <div class="timeline-content">
+                    <div class="timeline-date">Step 6</div>
+                    <h3>Admission Decision</h3>
+                    <p>Receive your admission decision via email and SMS. If accepted, complete enrollment procedures and prepare for orientation.</p>
+                    <div class="timeline-duration">
+                        <i class="fas fa-clock"></i>
+                        <span>2-3 weeks</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="timeline-footer">
+            <div class="timeline-cta">
+                <h3>Ready to Start Your Journey?</h3>
+                <p>Begin your application today and join our community of future technology leaders</p>
+                <a href="https://iatseg.org/admission/?s_id=1310" class="btn btn-primary">
+                    <i class="fas fa-rocket"></i>
+                    Start Application
+                </a>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    
+    <script>
+        // Scroll animation for revealing timeline items
+        window.addEventListener('scroll', function() {
+            const items = document.querySelectorAll('.timeline-item');
+            const windowHeight = window.innerHeight;
+            const revealPoint = 150;
+
+            items.forEach(item => {
+                const itemTop = item.getBoundingClientRect().top;
+
+                if (itemTop < windowHeight - revealPoint) {
+                    item.classList.add('visible');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
